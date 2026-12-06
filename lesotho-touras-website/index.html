@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> HOME | Lesotho tour-as</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            
+            <img class="logo" width="100" height="100" src="images/touras%20logo.gif" alt="Tour-as logo">
+
+            <h1>Lesotho tour-est </h1>
+
+            <button class="nav-toggle btn btn-outline-secondary d-md-none" type="button" id="navToggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-list" id="navList">
+                <li><a href="index.html">home</a></li>
+                <li><a href="about.html">about</a></li>
+                <li><a href="services.html">services</a></li>
+                <li><a href="gallary.html">Gallary</a></li>
+                <li><a href="contact.html">contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!--hero video playing in the background -->
+        <section class="hero">
+
+            <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="images/gallery1.jpg">
+                <source src="images/herovid.mp4" type="video/mp4">
+            </video>
+
+            <div class="hero-content">
+                <h1>Welcome to lesotho </h1>
+                <p>Tour-as is booking service specializing on take your brathing away with visit to lesotho a glorious mountain kingdom</p>
+                <a href="#book-trip" class="btn btn-primary">book now</a>
+            </div>
+        </section>
+
+        <!--thre cards about use-->
+        <section class="about">
+
+            <!--firt card -->
+            <div class="card">
+                <img src="images/gallery1.jpg" class="card-photo" alt="Maluti Mountains in Lesotho">
+                <h1>Mountain Tours</h1>
+     
+                <p>Explore the beautiful mountains of Lesotho and get lost in their caves for memories you'll forever remember.</p>
+                <a href="services.html" class="btn btn-outline-primary btn-sm mt-auto">Explore</a>
+            </div>
+
+            <!--secont card-->
+            <div class="card">
+                <img src="images/gallery2.jpg" class="card-photo" alt="Highland pony and hiking trail in Lesotho">
+                <h1>Adventures</h1>
+     
+                <p> Adventure under the warm scochin sun of lesotho memories to remember</p>
+                <a href="services.html" class="btn btn-outline-primary btn-sm mt-auto">Explore</a>
+            </div>
+
+            <!--third card-->
+            <div class="card">
+                <img src="images/gallery3.jpg" class="card-photo" alt="Maseru culture and Basotho heritage">
+                <h1>Culture</h1>
+                <p>Experience the rich culture and traditions of maseru in lesotho.</p>
+                <a href="services.html" class="btn btn-outline-primary btn-sm mt-auto">Explore</a>
+            </div>
+
+        </section>
+
+        <!---boook form -->
+        <section id="book-trip">
+            <h1>Book <span>Trip</span></h1>
+            <div id="bookingAlert" class="mt-3"></div>
+            <div class="card p-4 mt-3">
+                <form id="bookingForm" novalidate>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label" for="date">Date:</label>
+                            <input class="form-control" id="date" type="date" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label" for="service">Service</label>
+                            <select class="form-select" id="service" required>
+                                <option value="">Choose a service...</option>
+                                <option value="tour">Tour </option>
+                                <option value="adventure">Adventure in the mountains</option>
+                                <option value="cultural">Maseru Culture</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label" for="people">Number of people</label>
+                            <input class="form-control" id="people" type="number" min="1" max="50" placeholder="1" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label" for="additionalInfo">additional information:</label>
+                            <textarea class="form-control" id="additionalInfo" rows="2" placeholder="Any special requests..."></textarea>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary mt-3" type="submit">Book Trip</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+    <footer>
+        <p>&copy; 2026 Lesotho | tour-est</p>
+
+        <div class="social-icons">
+            <a href="https://www.facebook.com/lesotho-tour-as" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://x.com/lesotho-tour-as" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://www.instagram.com/lesotho-tour-as" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
